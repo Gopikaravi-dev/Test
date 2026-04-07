@@ -1,4 +1,4 @@
-package com.example.demo.Dto;
+package com.example.test.Dto;
 
 public class LoginRequest {
 
